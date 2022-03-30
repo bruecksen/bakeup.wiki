@@ -1,14 +1,13 @@
-Welcome to the bakeup wiki!
-Bakeup MVP
+# Bakeup MVP
 
 
-SOLAWI/ABO Modell
+## SOLAWI/ABO  Modell
 Menschen wollen Brot, gehen auf eine Internetseite und auf der Internetseite melden sie sich an. Dort wird der nächste, die nächsten Backtage angezeigt mit unterschiedlichen Broten und Anzahl und Eigenschaften angezeigt. user können sich für den Backtag anmelden (bekommen dann Brot). 
 Menschen können ein Abo model kaufen, Auswahl Anzahl Brote pro Woche kostet Richtwert. Menschen wählen einfach aus wieviel Brot sie pro Woche haben wollen und was sie dafür bezahlen können. Geld wird dann pro Monat abgebucht.
 
 
 
-Backshop
+## Backshop
 Useraccounts (Depot)
 Produkte
 Kategorien
@@ -18,7 +17,7 @@ Bestellung sagt ob ich an dem Tag Backwaren haben möchte
 (Bezahl Abo Modell, unabhängig von der Ware, für ein Jahr?)
 Bestellstatus
 
-Backstube
+## Backstube
 Produkte
 Rezepte
 Abläufe
@@ -32,7 +31,7 @@ Lieferschein (depot, filiale, personengebunden)
 
 
 
-Graubrot
+## Graubrot
 
 Vorteig
 Zutaten: Roggenmehl 1150, Wasser, Sauerteig 
@@ -75,7 +74,7 @@ Produkt: Graubrot
  
 
 
-Produktionsplanung:
+## Produktionsplanung:
 Backtag festlegen
 Bestellungen aufteilen in Batches
 Anzeige aller Produkte inklusive Zwischenprodukte (composable)
@@ -85,10 +84,10 @@ Terminieren aller Zwischenprodukte
 Produktionsplan (pdf)
 
 
-Bestellung:
+## Bestellung:
 Bäcker fügt bestellbare Produkte und die dazugehörigen Backtage mit einer maximalen Bestellmenge hinzu.
 Kunde geht auf die Webseite und meldet sich an. Der Kunde wählt ein Brot-Abo (turnus: wöchentlich, zwei wöchentlich, monatlich) aus. Kunde bekommt Backtage der nächsten Wochen angezeigt und wählt passende Backtage aus und kann Bestellung anpassen. X Tage vor dem Backtag kann die Bestellung nicht mehr verändert werden, alle Bestellungen stehen fest.
 
-Kunde Onboarding:
+## Kunde Onboarding:
 Kundendaten aufnehmen (Name, Anschrift, Email, Telefon), (Kundendepot/Verkaufsstelle)
 
