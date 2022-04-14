@@ -75,13 +75,13 @@ Produkt: Graubrot
 
 
 ## Produktionsplanung:
-Backtag festlegen
-Bestellungen aufteilen in Batches
-Anzeige aller Produkte inklusive Zwischenprodukte (composable)
-Aggregieren aller Zwischenprodukte
-Portonieren aller Zwischenprodukte
-Terminieren aller Zwischenprodukte
-Produktionsplan (pdf)
+- Backtag festlegen
+- Anzeige aller Produkte inklusive Zwischenprodukte (composable)
+- Bestellungen aufteilen in Batches
+- Aggregieren aller Zwischenprodukte
+- Portonieren aller Zwischenprodukte
+- Terminieren aller Zwischenprodukte
+- Produktionsplan (pdf)
 
 
 ## Bestellung:
