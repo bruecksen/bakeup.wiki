@@ -8,26 +8,26 @@ Menschen können ein Abo model kaufen, Auswahl Anzahl Brote pro Woche kostet Ric
 
 
 ## Backshop
-Useraccounts (Depot)
-Produkte
-Kategorien
-Metaprodukt (spezial brot, gemüse der solawi)
-Backtage / Bestellziel
-Bestellung sagt ob ich an dem Tag Backwaren haben möchte
-(Bezahl Abo Modell, unabhängig von der Ware, für ein Jahr?)
-Bestellstatus
+- Useraccounts (Depot)
+- Produkte
+- Kategorien
+- Metaprodukt (spezial brot, gemüse der solawi)
+- Backtage / Bestellziel
+- Bestellung sagt ob ich an dem Tag Backwaren haben möchte
+- (Bezahl Abo Modell, unabhängig von der Ware, für ein Jahr?)
+- Bestellstatus
 
 ## Backstube
-Produkte
-Rezepte
-Abläufe
-Warenbedarf
-Waren
-(Lager)
-(Lieferant)
-Backplan/Produktionsplan
-Istbestand/Sollbestand (was passiert mit der differenz?)
-Lieferschein (depot, filiale, personengebunden)
+- Produkte
+- Rezepte
+- Abläufe
+- Warenbedarf
+- Waren
+- (Lager)
+- (Lieferant)
+- Backplan/Produktionsplan
+- Istbestand/Sollbestand (was passiert mit der differenz?)
+- Lieferschein (depot, filiale, personengebunden)
 
 
 
