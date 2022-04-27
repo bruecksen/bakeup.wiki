@@ -1,0 +1,1 @@
+Was braucht es alles um eine Eintagsbäckerei auszustatten?
