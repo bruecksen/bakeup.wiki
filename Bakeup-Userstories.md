@@ -92,3 +92,11 @@ Kunde geht auf die Webseite und meldet sich an. Der Kunde wählt ein Brot-Abo (t
 ## Kunde Onboarding:
 Kundendaten aufnehmen (Name, Anschrift, Email, Telefon), (Kundendepot/Verkaufsstelle)
 
+## Rezept erstellen:
+Bäcker will Weizenbrötchen backen:
+1. Legt weizenbrötchen als produkt an
+2. legt Hauptteig Weizenbrötchenteig an
+3. wählt Weizenvorteig aus Vorteig liste aus oder erstellt einen neuen Vorteig
+4. wählt weitere Zutaten für den Hauptteig aus oder erstellt diese
+5. Kann verhältnisse durch einfache anpassung der TA oder prozente der Mehle und Hefen/Sauerteigen einstellen
+
